@@ -1,0 +1,5 @@
+attendeeEmail,overallRating,contentRating,venueRating,speakerRating,comment,submittedAt
+user1@mail.com,5,4,5,4,Great event,2026-06-01T10:00:00
+user2@mail.com,4,4,4,5,Very informative,2026-06-01T12:00:00
+user3@mail.com,5,5,5,5,Excellent session,2026-06-02T09:00:00
+

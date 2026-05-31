@@ -1,0 +1,4 @@
+attendeeName,attendeeEmail,attendeePhone,company,ticketType,registrationDate,amountPaid,paymentId
+Rahul,rahul@mail.com,9990001111,ABC,General,2026-06-01,1000,PAY001
+Neha,neha@mail.com,9990002222,XYZ,VIP,2026-06-02,2000,PAY002
+

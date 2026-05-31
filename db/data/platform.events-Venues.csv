@@ -1,0 +1,4 @@
+name,address,city,capacity,type,amenities,hourlyRate,contactPerson,phone,isActive
+Tech Hall,MG Road,Bangalore,500,Auditorium,WiFi,Projector,5000,Raj,9991110001,true
+Conf Center,OMR,Chennai,300,ConferenceHall,AC,WiFi,3000,Amit,9991110002,true
+Open Arena,HItech City,Hyderabad,800,Outdoor,Parking,Stage,7000,Kiran,9991110003,true

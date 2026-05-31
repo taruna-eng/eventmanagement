@@ -1,0 +1,4 @@
+name,email,phone,bio,company,designation,expertise,photoUrl,rating,totalTalks,isActive
+Ravi Kumar,ravi@mail.com,9991112221,Expert in AI,Google,Engineer,AI,https://img.com/ravi.jpg,5,20,true
+Anita Singh,anita@mail.com,9991112222,JS Expert,Amazon,Senior Dev,JS,https://img.com/anita.jpg,4,15,true
+

@@ -1,0 +1,4 @@
+title,description,eventType,startDate,endDate,startTime,endTime,maxAttendees,ticketPrice,organizerName,organizerEmail,tags
+AI Conference,Tech event,Conference,2026-06-10,2026-06-10,09:00:00,17:00:00,300,1000,John,john@mail.com,AI,ML
+Workshop JS,Learning JS,Workshop,2026-06-15,2026-06-15,10:00:00,16:00:00,100,500,Alice,alice@mail.com,JS,Frontend
+
